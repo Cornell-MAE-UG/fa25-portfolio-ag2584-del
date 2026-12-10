@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Elias Herrera Hernandez - Portfolio
+title: Arda Griffin - Portfolio
 permalink: /projects/
 ---
 
